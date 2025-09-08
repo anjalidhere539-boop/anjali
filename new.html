@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agriculture Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+    }
+
+    /* Header */
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .hero button {
+      margin-top: 15px;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      background: #ffcc00;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .hero button:hover {
+      background: #e6b800;
+    }
+
+    /* About Section */
+    .about {
+      padding: 50px;
+      background: #fff;
+      text-align: center;
+    }
+    .about h2 {
+      margin-bottom: 20px;
+      color: #2e7d32;
+    }
+
+    /* Services Section */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 50px;
+      background: #eef7ee;
+    }
+    .service {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    }
+    .service h3 {
+      color: #2e7d32;
+    }
+
+    /* News Section */
+    .news {
+      padding: 50px;
+      text-align: center;
+    }
+    .news h2 {
+      color: #2e7d32;
+      margin-bottom: 20px;
+    }
+    .news p {
+      max-width: 600px;
+      margin: auto;
+    }
+
+    /* Footer */
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>AgroWorld</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div>
+      <h2>Empowering Farmers, Growing the Future</h2>
+      <button>Learn More</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About Us</h2>
+    <p>
+      Welcome to AgroWorld – a platform dedicated to sustainable farming, modern techniques, and empowering farmers with resources, knowledge, and tools to grow a better tomorrow.
+    </p>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services">
+    <div class="service">
+      <h3>🌱 Seeds & Fertilizers</h3>
+      <p>High-quality seeds and organic fertilizers for better yields.</p>
+    </div>
+    <div class="service">
+      <h3>🚜 Farm Equipment</h3>
+      <p>Modern machinery to make farming efficient and sustainable.</p>
+    </div>
+    <div class="service">
+      <h3>📊 Market Prices</h3>
+      <p>Daily updates on mandi prices for crops and commodities.</p>
+    </div>
+    <div class="service">
+      <h3>☁️ Weather Forecast</h3>
+      <p>Accurate weather reports to help plan farming activities.</p>
+    </div>
+  </section>
+
+  <!-- News Section -->
+  <section class="news">
+    <h2>Latest News</h2>
+    <p>Stay updated with the latest agricultural news, government schemes, and success stories from farmers around the world.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 AgroWorld | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

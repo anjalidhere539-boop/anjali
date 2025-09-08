@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Signup Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #6a11cb, #81a8eb);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+      width: 350px;
+      text-align: center;
+      position: relative;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #2575fc;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #6c99e8;
+    }
+
+    .toggle-link {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .toggle-link span {
+      color: #2575fc;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* Popup Styles */
+    .popup {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+    }
+
+    .popup-content {
+      background: #fff;
+      padding: 25px 30px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .popup-content h3 {
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    .popup-content button {
+      background: #8bace4;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .popup-content button:hover {
+      background: #1b5bcc;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2 id="form-title">Login</h2>
+    <form id="auth-form">
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <input type="password" id="confirm-pass" placeholder="Confirm Password" style="display: none;">
+      <button type="submit">Submit</button>
+    </form>
+    <p class="toggle-link" id="toggle-text">
+      Don’t have an account? <span onclick="toggleForm()">Sign Up</span>
+    </p>
+  </div>
+
+  <!-- Popup Modal -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <h3>🎉 Congratulations!</h3>
+      <p>You have successfully submitted the form.</p>
+      <button onclick="closePopup()">OK</button>
+    </div>
+  </div>
+
+  <script>
+    function toggleForm() {
+      let formTitle = document.getElementById("form-title");
+      let confirmPass = document.getElementById("confirm-pass");
+      let toggleText = document.getElementById("toggle-text");
+
+      if (formTitle.innerText === "Login") {
+        formTitle.innerText = "Sign Up";
+        confirmPass.style.display = "block";
+        toggleText.innerHTML = 'Already have an account? <span onclick="toggleForm()">Login</span>';
+      } else {
+        formTitle.innerText = "Login";
+        confirmPass.style.display = "none";
+        toggleText.innerHTML = 'Don’t have an account? <span onclick="toggleForm()">Sign Up</span>';
+      }
+    }
+
+    // Handle form submit
+    document.getElementById("auth-form").addEventListener("submit", function(e) {
+      e.preventDefault(); // Prevent real submission
+      document.getElementById("popup").style.display = "flex";
+    });
+
+    function closePopup() {
+      document.getElementById("popup").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
